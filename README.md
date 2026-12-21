@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<a href="https://github.com/SamppurnaTH"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&height=40&lines=I%20build%20AI%20products%20end-to-end%2C%20from%20model%20to%20production.;3%2C765%20contributions%20since%20December%202023;Currently%20building%20tracepilot-ai;Shipping%20with%20Python%20%C2%B7%20Jupyter%20Notebook%20%C2%B7%20Java" alt="I build AI products end-to-end, from model to production."/></a>
+<a href="https://github.com/SamppurnaTH"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&height=40&lines=I%20build%20AI%20products%20end-to-end%2C%20from%20model%20to%20production.;3%2C725%20contributions%20since%20December%202023;Currently%20building%20FarmConnect;Shipping%20with%20Python%20%C2%B7%20Jupyter%20Notebook%20%C2%B7%20TypeScript" alt="I build AI products end-to-end, from model to production."/></a>
 
 <a href="https://venu-thota-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 
@@ -33,17 +33,17 @@
 </td></tr>
 <tr><td>🔭</td><td><b>Currently building</b></td><td>
 
-**[tracepilot-ai](https://github.com/SamppurnaTH/tracepilot-ai)**: The AI debugger that proves its fix, or tells you it can't.
+**[FarmConnect](https://github.com/SamppurnaTH/FarmConnect)**: KrishiSetu is a web-based agricultural platform that connects farmers directly with markets and stakeholders, enabling efficient supply chain management and better price realization.
 
 </td></tr>
 <tr><td>🧠</td><td><b>Focus areas</b></td><td>
 
-**AI / ML · Full-stack · Backend** across 13 public projects
+**AI / ML · Full-stack** across 10 public projects
 
 </td></tr>
 <tr><td>⚡</td><td><b>Contributions</b></td><td>
 
-**3,765** since December 2023 · **8**-day streak (best **26**)
+**3,725** since December 2023 · **8**-day streak (best **26**)
 
 </td></tr>
 <tr><td>🤝</td><td><b>Open to</b></td><td>
@@ -75,54 +75,51 @@ full-time roles, freelance work and collaborations
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SamppurnaTH/tracepilot-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tracepilot-ai-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/tracepilot-ai-light.svg"><img src="assets/cards/tracepilot-ai-dark.svg" alt="tracepilot-ai" width="100%"></picture></a>
-
-<p align="center"><sub><a href="https://tracepilot-ai.vercel.app"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/SamppurnaTH/tracepilot-ai"><b>Source</b></a><br/><code>Pydantic</code> · <code>pytest</code> · <code>Next.js</code> · <code>TypeScript</code> · <code>React</code> · <code>FastAPI</code></sub></p>
-
-</td>
-<td width="50%" valign="top"><a href="https://github.com/SamppurnaTH/ShipeSpace"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ShipeSpace-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/ShipeSpace-light.svg"><img src="assets/cards/ShipeSpace-dark.svg" alt="ShipeSpace" width="100%"></picture></a>
-
-<p align="center"><sub><a href="https://krevo-web.onrender.com"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/SamppurnaTH/ShipeSpace"><b>Source</b></a><br/><code>Spring Boot</code> · <code>MongoDB</code> · <code>OpenAPI</code> · <code>Redis</code> · <code>Testcontainers</code> · <code>JUnit</code></sub></p>
-
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://github.com/SamppurnaTH/quantedge-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/quantedge-bot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/quantedge-bot-light.svg"><img src="assets/cards/quantedge-bot-dark.svg" alt="quantedge-bot" width="100%"></picture></a>
 
-<p align="center"><sub><a href="https://github.com/SamppurnaTH/quantedge-bot"><b>Source</b></a><br/><code>pandas</code> · <code>pytest</code> · <code>NumPy</code> · <code>Streamlit</code> · <code>Matplotlib / Plotly</code> · <code>Python</code></sub></p>
+<p align="center"><sub><a href="https://github.com/SamppurnaTH/quantedge-bot"><b>Source</b></a><br/><code>pandas</code> · <code>NumPy</code> · <code>Streamlit</code> · <code>Matplotlib / Plotly</code> · <code>pytest</code> · <code>Python</code></sub></p>
 
 </td>
 <td width="50%" valign="top"><a href="https://github.com/SamppurnaTH/FarmConnect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/FarmConnect-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/FarmConnect-light.svg"><img src="assets/cards/FarmConnect-dark.svg" alt="FarmConnect" width="100%"></picture></a>
 
-<p align="center"><sub><a href="https://github.com/SamppurnaTH/FarmConnect"><b>Source</b></a><br/><code>Vite</code> · <code>Tailwind CSS</code> · <code>Radix UI</code> · <code>OpenAPI</code> · <code>Spring Boot</code> · <code>Testing Library</code></sub></p>
+<p align="center"><sub><a href="https://github.com/SamppurnaTH/FarmConnect"><b>Source</b></a><br/><code>Vite</code> · <code>TypeScript</code> · <code>Spring Boot</code> · <code>Spring Cloud</code> · <code>Zustand</code> · <code>Redis</code></sub></p>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SamppurnaTH/mental-health-predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/mental-health-predictor-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/mental-health-predictor-light.svg"><img src="assets/cards/mental-health-predictor-dark.svg" alt="mental-health-predictor" width="100%"></picture></a>
 
-<p align="center"><sub><a href="https://mental-health-predictor-phi.vercel.app/"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/SamppurnaTH/mental-health-predictor"><b>Source</b></a><br/><code>Radix UI</code> · <code>FastAPI</code> · <code>NumPy</code> · <code>React</code> · <code>pandas</code> · <code>Tailwind CSS</code></sub></p>
+<p align="center"><sub><a href="https://mental-health-predictor-phi.vercel.app/"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/SamppurnaTH/mental-health-predictor"><b>Source</b></a><br/><code>pandas</code> · <code>Radix UI</code> · <code>scikit-learn</code> · <code>NumPy</code> · <code>XGBoost</code> · <code>TypeScript</code></sub></p>
 
 </td>
-<td width="50%" valign="top"><a href="https://github.com/SamppurnaTH/YatraMind-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/YatraMind-AI-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/YatraMind-AI-light.svg"><img src="assets/cards/YatraMind-AI-dark.svg" alt="YatraMind-AI" width="100%"></picture></a>
+<td width="50%" valign="top"><a href="https://github.com/SamppurnaTH/titanic-pre-processing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/titanic-pre-processing-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/titanic-pre-processing-light.svg"><img src="assets/cards/titanic-pre-processing-dark.svg" alt="titanic-pre-processing" width="100%"></picture></a>
 
-<p align="center"><sub><a href="https://github.com/SamppurnaTH/YatraMind-AI"><b>Source</b></a><br/><code>pandas</code> · <code>Matplotlib / Plotly</code> · <code>NumPy</code> · <code>PyTorch</code> · <code>Hugging Face</code> · <code>scikit-learn</code></sub></p>
+<p align="center"><sub><a href="https://github.com/SamppurnaTH/titanic-pre-processing"><b>Source</b></a><br/><code>pandas</code> · <code>Matplotlib / Plotly</code> · <code>scikit-learn</code> · <code>NumPy</code> · <code>Jupyter</code> · <code>Python</code></sub></p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/SamppurnaTH/heart-disease-prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/heart-disease-prediction-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/heart-disease-prediction-light.svg"><img src="assets/cards/heart-disease-prediction-dark.svg" alt="heart-disease-prediction" width="100%"></picture></a>
+
+<p align="center"><sub><a href="https://github.com/SamppurnaTH/heart-disease-prediction"><b>Source</b></a><br/><code>pandas</code> · <code>Matplotlib / Plotly</code> · <code>scikit-learn</code> · <code>NumPy</code> · <code>Jupyter</code> · <code>Python</code></sub></p>
+
+</td>
+<td width="50%" valign="top"><a href="https://github.com/SamppurnaTH/iris-knn-classification"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/iris-knn-classification-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/iris-knn-classification-light.svg"><img src="assets/cards/iris-knn-classification-dark.svg" alt="iris-knn-classification" width="100%"></picture></a>
+
+<p align="center"><sub><a href="https://github.com/SamppurnaTH/iris-knn-classification"><b>Source</b></a><br/><code>pandas</code> · <code>Matplotlib / Plotly</code> · <code>scikit-learn</code> · <code>NumPy</code> · <code>Jupyter</code> · <code>Python</code></sub></p>
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>📂 More public projects (7)</b></summary>
+<summary><b>📂 More public projects (4)</b></summary>
 
 | Project | What it does | Stack | Active |
 |:--|:--|:--|--:|
-| **[titanic-pre-processing](https://github.com/SamppurnaTH/titanic-pre-processing)** | This project is part of an AI &amp; ML Internship where we clean and preprocess the Titanic… | `pandas`, `Matplotlib / Plotly`, `NumPy`, `scikit-learn`, `Jupyter` | 1y ago |
-| **[heart-disease-prediction](https://github.com/SamppurnaTH/heart-disease-prediction)** | This project is part of an AI &amp; ML Internship, aiming to predict heart disease presence… | `pandas`, `Matplotlib / Plotly`, `NumPy`, `scikit-learn`, `Jupyter` | 1y ago |
-| **[iris-knn-classification](https://github.com/SamppurnaTH/iris-knn-classification)** | This project is part of an AI &amp; ML Internship, aiming to classify Iris flower species… | `pandas`, `Matplotlib / Plotly`, `NumPy`, `scikit-learn`, `Jupyter` | 1y ago |
-| **[customer-segmentation-kmeans](https://github.com/SamppurnaTH/customer-segmentation-kmeans)** | Customer Segmentation - K-Means Clustering | `pandas`, `Matplotlib / Plotly`, `NumPy`, `scikit-learn`, `Jupyter` | 1y ago |
-| **[breast-cancer-svm](https://github.com/SamppurnaTH/breast-cancer-svm)** | Breast Cancer Detection - Support Vector Machines (SVM) | `pandas`, `Matplotlib / Plotly`, `NumPy`, `scikit-learn`, `Jupyter` | 1y ago |
-| **[breast-cancer-logistic-regression](https://github.com/SamppurnaTH/breast-cancer-logistic-regression)** | Logistic Regression model for Breast Cancer Detection (AI &amp; ML Internship Task-4) | `pandas`, `Matplotlib / Plotly`, `NumPy`, `scikit-learn`, `Jupyter` | 1y ago |
+| **[customer-segmentation-kmeans](https://github.com/SamppurnaTH/customer-segmentation-kmeans)** | Customer Segmentation - K-Means Clustering | `pandas`, `Matplotlib / Plotly`, `scikit-learn`, `NumPy`, `Jupyter` | 1y ago |
+| **[breast-cancer-svm](https://github.com/SamppurnaTH/breast-cancer-svm)** | Breast Cancer Detection - Support Vector Machines (SVM) | `pandas`, `Matplotlib / Plotly`, `scikit-learn`, `NumPy`, `Jupyter` | 1y ago |
+| **[breast-cancer-logistic-regression](https://github.com/SamppurnaTH/breast-cancer-logistic-regression)** | Logistic Regression model for Breast Cancer Detection (AI &amp; ML Internship Task-4) | `pandas`, `Matplotlib / Plotly`, `scikit-learn`, `NumPy`, `Jupyter` | 1y ago |
 | **[house-price-regression](https://github.com/SamppurnaTH/house-price-regression)** | Housing Price Prediction - Linear Regression (Task-3) | `pandas`, `Matplotlib / Plotly`, `scikit-learn`, `Jupyter` | 1y ago |
 
 </details>
@@ -136,13 +133,13 @@ full-time roles, freelance work and collaborations
 <sub>Auto-detected from the dependency files of my public repositories. The number on each badge is how many projects use it.</sub>
 
 <table>
-<tr><td align="right" width="130"><b>Languages</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,css,java&theme=light&perline=14"><img src="https://skillicons.dev/icons?i=py,ts,css,java&theme=dark&perline=14" height="40" alt="Languages"></picture></td></tr>
-<tr><td align="right" width="130"><b>Frontend</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=light&perline=14"><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark&perline=14" height="40" alt="Frontend"></picture><br/><img src="https://img.shields.io/badge/Radix%20UI-2-1f2433?style=flat-square&logo=radixui&logoColor=white" alt="Radix UI"> <img src="https://img.shields.io/badge/Zustand-1-1f2433?style=flat-square" alt="Zustand"></td></tr>
-<tr><td align="right" width="130"><b>Backend</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,spring,flask&theme=light&perline=14"><img src="https://skillicons.dev/icons?i=fastapi,spring,flask&theme=dark&perline=14" height="40" alt="Backend"></picture><br/><img src="https://img.shields.io/badge/OpenAPI-2-1f2433?style=flat-square&logo=swagger&logoColor=white" alt="OpenAPI"> <img src="https://img.shields.io/badge/Pydantic-1-1f2433?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic"> <img src="https://img.shields.io/badge/Spring%20Cloud-1-1f2433?style=flat-square&logo=spring&logoColor=white" alt="Spring Cloud"></td></tr>
-<tr><td align="right" width="130"><b>AI / ML</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=sklearn,pytorch&theme=light&perline=14"><img src="https://skillicons.dev/icons?i=sklearn,pytorch&theme=dark&perline=14" height="40" alt="AI / ML"></picture><br/><img src="https://img.shields.io/badge/pandas-10-1f2433?style=flat-square&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-9-1f2433?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib%20%2F%20Plotly-9-1f2433?style=flat-square&logo=plotly&logoColor=white" alt="Matplotlib / Plotly"> <img src="https://img.shields.io/badge/Jupyter-9-1f2433?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"> <img src="https://img.shields.io/badge/Streamlit-1-1f2433?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/LLM%20APIs-1-1f2433?style=flat-square&logo=openai&logoColor=white" alt="LLM APIs"> <img src="https://img.shields.io/badge/Hugging%20Face-1-1f2433?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face"> <img src="https://img.shields.io/badge/XGBoost-1-1f2433?style=flat-square" alt="XGBoost"></td></tr>
-<tr><td align="right" width="130"><b>Data &amp; Infra</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=redis,mongodb,kafka,postgres&theme=light&perline=14"><img src="https://skillicons.dev/icons?i=redis,mongodb,kafka,postgres&theme=dark&perline=14" height="40" alt="Data &amp; Infra"></picture></td></tr>
-<tr><td align="right" width="130"><b>Testing</b></td><td><img src="https://img.shields.io/badge/pytest-2-1f2433?style=flat-square&logo=pytest&logoColor=white" alt="pytest"> <img src="https://img.shields.io/badge/JUnit-2-1f2433?style=flat-square&logo=junit5&logoColor=white" alt="JUnit"> <img src="https://img.shields.io/badge/Testcontainers-1-1f2433?style=flat-square" alt="Testcontainers"> <img src="https://img.shields.io/badge/Testing%20Library-1-1f2433?style=flat-square&logo=testinglibrary&logoColor=white" alt="Testing Library"></td></tr>
-<tr><td align="right" width="130"><b>DevOps &amp; Tools</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=githubactions,vercel,docker,git,github,vscode,linux&theme=light&perline=14"><img src="https://skillicons.dev/icons?i=githubactions,vercel,docker,git,github,vscode,linux&theme=dark&perline=14" height="40" alt="DevOps &amp; Tools"></picture><br/><img src="https://img.shields.io/badge/Render-2-1f2433?style=flat-square&logo=render&logoColor=white" alt="Render"></td></tr>
+<tr><td align="right" width="130"><b>Languages</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,java&theme=light&perline=14"><img src="https://skillicons.dev/icons?i=py,ts,java&theme=dark&perline=14" height="40" alt="Languages"></picture></td></tr>
+<tr><td align="right" width="130"><b>Frontend</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tailwind,react,vite,nextjs&theme=light&perline=14"><img src="https://skillicons.dev/icons?i=tailwind,react,vite,nextjs&theme=dark&perline=14" height="40" alt="Frontend"></picture><br/><img src="https://img.shields.io/badge/Radix%20UI-2-1f2433?style=flat-square&logo=radixui&logoColor=white" alt="Radix UI"> <img src="https://img.shields.io/badge/Zustand-1-1f2433?style=flat-square" alt="Zustand"></td></tr>
+<tr><td align="right" width="130"><b>Backend</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=spring,fastapi&theme=light&perline=14"><img src="https://skillicons.dev/icons?i=spring,fastapi&theme=dark&perline=14" height="40" alt="Backend"></picture><br/><img src="https://img.shields.io/badge/Spring%20Cloud-1-1f2433?style=flat-square&logo=spring&logoColor=white" alt="Spring Cloud"> <img src="https://img.shields.io/badge/OpenAPI-1-1f2433?style=flat-square&logo=swagger&logoColor=white" alt="OpenAPI"></td></tr>
+<tr><td align="right" width="130"><b>AI / ML</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=sklearn&theme=light&perline=14"><img src="https://skillicons.dev/icons?i=sklearn&theme=dark&perline=14" height="40" alt="AI / ML"></picture><br/><img src="https://img.shields.io/badge/pandas-9-1f2433?style=flat-square&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-8-1f2433?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib%20%2F%20Plotly-8-1f2433?style=flat-square&logo=plotly&logoColor=white" alt="Matplotlib / Plotly"> <img src="https://img.shields.io/badge/Jupyter-8-1f2433?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"> <img src="https://img.shields.io/badge/Streamlit-1-1f2433?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/XGBoost-1-1f2433?style=flat-square" alt="XGBoost"></td></tr>
+<tr><td align="right" width="130"><b>Data &amp; Infra</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=redis,postgres,kafka&theme=light&perline=14"><img src="https://skillicons.dev/icons?i=redis,postgres,kafka&theme=dark&perline=14" height="40" alt="Data &amp; Infra"></picture></td></tr>
+<tr><td align="right" width="130"><b>Testing</b></td><td><img src="https://img.shields.io/badge/pytest-1-1f2433?style=flat-square&logo=pytest&logoColor=white" alt="pytest"> <img src="https://img.shields.io/badge/Testing%20Library-1-1f2433?style=flat-square&logo=testinglibrary&logoColor=white" alt="Testing Library"> <img src="https://img.shields.io/badge/JUnit-1-1f2433?style=flat-square&logo=junit5&logoColor=white" alt="JUnit"></td></tr>
+<tr><td align="right" width="130"><b>DevOps &amp; Tools</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=githubactions,docker,vercel,git,github,vscode,linux&theme=light&perline=14"><img src="https://skillicons.dev/icons?i=githubactions,docker,vercel,git,github,vscode,linux&theme=dark&perline=14" height="40" alt="DevOps &amp; Tools"></picture><br/><img src="https://img.shields.io/badge/Render-1-1f2433?style=flat-square&logo=render&logoColor=white" alt="Render"></td></tr>
 </table>
 
 <br/>
@@ -153,12 +150,8 @@ full-time roles, freelance work and collaborations
 
 | | Repository | Commit | When |
 |:-:|:--|:--|--:|
-| 🎬 | [**tracepilot-ai**](https://github.com/SamppurnaTH/tracepilot-ai) | [Demo video: new 2:24 version narrated in the builder's cloned voice](https://github.com/SamppurnaTH/tracepilot-ai/commit/7d9f19465f335d799b938e2e1625f52e876e9862) | <sub>1mo ago</sub> |
-| 🏗️ | [**tracepilot-ai**](https://github.com/SamppurnaTH/tracepilot-ai) | [Build log: demo video and submission](https://github.com/SamppurnaTH/tracepilot-ai/commit/bbdd0473d994119f6948dc43ec17b3ff5062a846) | <sub>1mo ago</sub> |
-| ➕ | [**YatraMind-AI**](https://github.com/SamppurnaTH/YatraMind-AI) | [Add data cleaning audit to research notebook](https://github.com/SamppurnaTH/YatraMind-AI/commit/1defa2a5e0e1dc44e779664c3f1afe3d7dc4514f) | <sub>3mo ago</sub> |
-| 🐛 | [**ShipeSpace**](https://github.com/SamppurnaTH/ShipeSpace) | [fix: improve mobile navbar menu](https://github.com/SamppurnaTH/ShipeSpace/commit/7781ffaff5750d7156bbbfecd4f1739f826b43ee) | <sub>4mo ago</sub> |
-| 🔒 | [**YatraMind-AI**](https://github.com/SamppurnaTH/YatraMind-AI) | [Load local API keys and harden context services](https://github.com/SamppurnaTH/YatraMind-AI/commit/37b76d28a6f3b011c7b857113b6288edab3efdbf) | <sub>4mo ago</sub> |
-| 🐛 | [**ShipeSpace**](https://github.com/SamppurnaTH/ShipeSpace) | [fix: center policy page layout](https://github.com/SamppurnaTH/ShipeSpace/commit/370166a93176d54e96fff8620d665b4c8b09d77e) | <sub>4mo ago</sub> |
+| 🔧 | [**FarmConnect**](https://github.com/SamppurnaTH/FarmConnect) | [chore: implement production readiness improvements](https://github.com/SamppurnaTH/FarmConnect/commit/9659bd1f9674654bb72dadb2061aff6e3cecbc73) | <sub>7mo ago</sub> |
+| 📝 | [**FarmConnect**](https://github.com/SamppurnaTH/FarmConnect) | [docs: list all 7 demo personas in README and PRD](https://github.com/SamppurnaTH/FarmConnect/commit/0eb193f018c33075d90aebe96a21b153e9063633) | <sub>7mo ago</sub> |
 
 <br/>
 
@@ -178,4 +171,4 @@ full-time roles, freelance work and collaborations
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg"><img src="assets/footer-dark.svg" alt="Thanks for visiting" width="100%"></picture>
 
-<p align="center"><sub>🤖 Generated from live GitHub data by <a href="generate_readme.py">generate_readme.py</a> · last refresh 21 Dec 2026, 05:46 UTC</sub></p>
+<p align="center"><sub>🤖 Generated from live GitHub data by <a href="generate_readme.py">generate_readme.py</a> · last refresh 21 Dec 2026, 15:31 UTC</sub></p>
